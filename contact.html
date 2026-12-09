@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <title>Contact</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Contactez-moi</h2>
+
+      <form action="#" method="get">
+        <label for="nom">Nom</label>
+        <input type="text" name="nom" id="nom" />
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required />
+
+        <label for="age">Âge</label>
+        <input type="number" name="age" id="age" min="18" max="99" />
+
+
+        <p>Vous êtes intéressé par</p>
+        <div class="options">
+          <div>
+            <input type="checkbox" name="besoin" id="formation" value="formation" />
+            <label for="formation">Une formation</label>
+          </div>
+          <div>
+            <input type="checkbox" name="besoin" id="developpement" value="developpement" />
+            <label for="developpement">Du développement</label>
+          </div>
+          <div>
+            <input type="checkbox" name="besoin" id="consulting" value="consulting" />
+            <label for="consulting">Du consulting</label>
+          </div>
+        </div>
+
+
+        <p>Vous êtes</p>
+        <div class="options">
+          <div>
+              <input type="radio" name="statut" id="etudiant" value="etudiant" />
+              <label for="etudiant">Étudiant</label>
+          </div>
+          <div>
+              <input type="radio" name="statut" id="salarie" value="salarie" />
+              <label for="salarie">Salarié</label>
+          </div>
+          <div>
+              <input type="radio" name="statut" id="chomeur" value="chomeur" />
+              <label for="chomeur">Chômeur</label>
+          </div>
+        </div>
+
+        <label for="message">Message</label>
+        <textarea name="message" id="message"></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Portfolio - Noa Belhassen - 2026</p>
+    </footer>
+  </body>
+</html>
